@@ -1,0 +1,658 @@
+file,data_row,key,column,stream_position,published,generated,diff
+dim_region.csv,1,R01,lat,0,24.3672,24.367182020405163,1.80e-05
+dim_region.csv,1,R01,lon,10,100.4117,100.41168988591605,1.01e-05
+dim_region.csv,1,R01,area_km2,20,57007.5,57007.49605140225,3.95e-03
+dim_region.csv,1,R01,population_total,30,12464861,12464861.156507617,-1.57e-01
+dim_region.csv,2,R02,lat,1,34.1621,34.16214320896857,-4.32e-05
+dim_region.csv,2,R02,lon,11,119.3982,119.39819704323989,2.96e-06
+dim_region.csv,2,R02,area_km2,21,16857.0,16856.978155423556,2.18e-02
+dim_region.csv,2,R02,population_total,31,4074063,4074063.1747959973,-1.75e-01
+dim_region.csv,3,R03,lat,2,30.4439,30.443897010793886,2.99e-06
+dim_region.csv,3,R03,lon,12,116.6489,116.64885281600843,4.72e-05
+dim_region.csv,3,R03,area_km2,22,29832.3,29832.295125493543,4.87e-03
+dim_region.csv,3,R03,population_total,32,2048990,2048990.5853173668,-5.85e-01
+dim_region.csv,4,R04,lat,3,28.1772,28.177194231349624,5.77e-06
+dim_region.csv,4,R04,lon,13,104.2468,104.24678221356552,1.78e-05
+dim_region.csv,4,R04,area_km2,23,36140.8,36140.75667996379,4.33e-02
+dim_region.csv,4,R04,population_total,33,19018602,19018602.315263998,-3.15e-01
+dim_region.csv,5,R05,lat,4,20.6523,20.652316887521422,-1.69e-05
+dim_region.csv,5,R05,lon,14,103.6365,103.63649934414201,6.56e-07
+dim_region.csv,5,R05,area_km2,24,43765.9,43765.948658448055,-4.87e-02
+dim_region.csv,5,R05,population_total,34,19340135,19340135.03503154,-3.50e-02
+dim_region.csv,6,R06,lat,5,20.6519,20.651906845715445,-6.85e-06
+dim_region.csv,6,R06,lon,15,103.6681,103.66809019706868,9.80e-06
+dim_region.csv,6,R06,area_km2,25,71740.0,71739.95671840616,4.33e-02
+dim_region.csv,6,R06,population_total,35,16321229,16321229.083836054,-8.38e-02
+dim_region.csv,7,R07,lat,6,18.9874,18.98742140685939,-2.14e-05
+dim_region.csv,7,R07,lon,16,106.0848,106.08484485919075,-4.49e-05
+dim_region.csv,7,R07,area_km2,26,21972.3,21972.271483460576,2.85e-02
+dim_region.csv,7,R07,population_total,36,6648584,6648584.368128717,-3.68e-01
+dim_region.csv,8,R08,lat,7,32.725,32.7249944781739,5.52e-06
+dim_region.csv,8,R08,lon,17,110.4951,110.49512863264476,-2.86e-05
+dim_region.csv,8,R08,area_km2,27,48709.9,48709.927265156985,-2.73e-02
+dim_region.csv,8,R08,population_total,37,2675304,2675304.5889225705,-5.89e-01
+dim_region.csv,9,R09,lat,8,28.219,28.21895519963455,4.48e-05
+dim_region.csv,9,R09,lon,18,108.6389,108.63890037284231,-3.73e-07
+dim_region.csv,9,R09,area_km2,28,55355.2,55355.23835327361,-3.84e-02
+dim_region.csv,9,R09,population_total,38,13937274,13937274.109033413,-1.09e-01
+dim_region.csv,10,R10,lat,9,30.0372,30.037233822532773,-3.38e-05
+dim_region.csv,10,R10,lon,19,105.8246,105.82458280396084,1.72e-05
+dim_region.csv,10,R10,area_km2,29,8948.3,8948.285081199807,1.49e-02
+dim_region.csv,10,R10,population_total,39,9250927,9250927.879800346,-8.80e-01
+rel_geo_adjacency_static.csv,1,R01->R10,border_length_km,6702,125.8,125.79118196250153,8.82e-03
+rel_geo_adjacency_static.csv,1,R01->R10,distance_km,,826.8,826.8049290475637,-4.93e-03
+rel_geo_adjacency_static.csv,2,R01->R02,border_length_km,6703,110.6,110.55352152348502,4.65e-02
+rel_geo_adjacency_static.csv,2,R01->R02,distance_km,,2134.2,2134.181143472369,1.89e-02
+rel_geo_adjacency_static.csv,3,R02->R01,border_length_km,6704,141.9,141.86920203456455,3.08e-02
+rel_geo_adjacency_static.csv,3,R02->R01,distance_km,,2134.2,2134.181143472369,1.89e-02
+rel_geo_adjacency_static.csv,4,R02->R03,border_length_km,6705,213.6,213.5926988698307,7.30e-03
+rel_geo_adjacency_static.csv,4,R02->R03,distance_km,,487.5,487.4995871026194,4.13e-04
+rel_geo_adjacency_static.csv,5,R03->R02,border_length_km,6706,236.0,235.98435262913296,1.56e-02
+rel_geo_adjacency_static.csv,5,R03->R02,distance_km,,487.5,487.4995871026194,4.13e-04
+rel_geo_adjacency_static.csv,6,R03->R04,border_length_km,6707,159.0,159.01668257197804,-1.67e-02
+rel_geo_adjacency_static.csv,6,R03->R04,distance_km,,1227.9,1227.929189236653,-2.92e-02
+rel_geo_adjacency_static.csv,7,R04->R03,border_length_km,6708,182.3,182.29324106473038,6.76e-03
+rel_geo_adjacency_static.csv,7,R04->R03,distance_km,,1227.9,1227.929189236653,-2.92e-02
+rel_geo_adjacency_static.csv,8,R04->R05,border_length_km,6709,230.7,230.65472444778283,4.53e-02
+rel_geo_adjacency_static.csv,8,R04->R05,distance_km,,839.0,839.0014446715886,-1.44e-03
+rel_geo_adjacency_static.csv,9,R05->R04,border_length_km,6710,69.7,69.70937028258848,-9.37e-03
+rel_geo_adjacency_static.csv,9,R05->R04,distance_km,,839.0,839.0014446715886,-1.44e-03
+rel_geo_adjacency_static.csv,10,R05->R06,border_length_km,6711,96.4,96.415715573233,-1.57e-02
+rel_geo_adjacency_static.csv,10,R05->R06,distance_km,,3.3,3.2873269199686375,1.27e-02
+rel_geo_adjacency_static.csv,11,R06->R05,border_length_km,6712,191.8,191.7800012503165,2.00e-02
+rel_geo_adjacency_static.csv,11,R06->R05,distance_km,,3.3,3.2873269199686375,1.27e-02
+rel_geo_adjacency_static.csv,12,R06->R07,border_length_km,6713,214.7,214.74889238245993,-4.89e-02
+rel_geo_adjacency_static.csv,12,R06->R07,distance_km,,313.3,313.3085762972651,-8.58e-03
+rel_geo_adjacency_static.csv,13,R07->R06,border_length_km,6714,221.4,221.40580566611558,-5.81e-03
+rel_geo_adjacency_static.csv,13,R07->R06,distance_km,,313.3,313.3085762972651,-8.58e-03
+rel_geo_adjacency_static.csv,14,R07->R08,border_length_km,6715,133.0,133.02143537098652,-2.14e-02
+rel_geo_adjacency_static.csv,14,R07->R08,distance_km,,1589.5,1589.5105702516717,-1.06e-02
+rel_geo_adjacency_static.csv,15,R08->R07,border_length_km,6716,67.9,67.86798045837337,3.20e-02
+rel_geo_adjacency_static.csv,15,R08->R07,distance_km,,1589.5,1589.5105702516717,-1.06e-02
+rel_geo_adjacency_static.csv,16,R08->R09,border_length_km,6717,137.6,137.556295459924,4.37e-02
+rel_geo_adjacency_static.csv,16,R08->R09,distance_km,,531.7,531.6598349044558,4.02e-02
+rel_geo_adjacency_static.csv,17,R09->R08,border_length_km,6718,96.1,96.14691804141076,-4.69e-02
+rel_geo_adjacency_static.csv,17,R09->R08,distance_km,,531.7,531.6598349044558,4.02e-02
+rel_geo_adjacency_static.csv,18,R09->R10,border_length_km,6719,108.2,108.23929099932484,-3.93e-02
+rel_geo_adjacency_static.csv,18,R09->R10,distance_km,,340.0,339.9839261705159,1.61e-02
+rel_geo_adjacency_static.csv,19,R10->R09,border_length_km,6720,204.5,204.45351136750116,4.65e-02
+rel_geo_adjacency_static.csv,19,R10->R09,distance_km,,340.0,339.9839261705159,1.61e-02
+rel_geo_adjacency_static.csv,20,R10->R01,border_length_km,6721,65.1,65.10541720517737,-5.42e-03
+rel_geo_adjacency_static.csv,20,R10->R01,distance_km,,826.8,826.8049290475637,-4.93e-03
+fact_demography_yearly.csv,1,R01 2023,population_total,30,12464861,12464861.156507617,-1.57e-01
+fact_demography_yearly.csv,1,R01 2023,density_per_km2,,218.65,218.65300179800903,-3.00e-03
+fact_demography_yearly.csv,1,R01 2023,age_0_4_pct,61085,5.2,5.174316356045038,2.57e-02
+fact_demography_yearly.csv,1,R01 2023,age_5_14_pct,61086,14.4,14.44929007185852,-4.93e-02
+fact_demography_yearly.csv,1,R01 2023,age_15_64_pct,,67.5,67.5080131544452,-8.01e-03
+fact_demography_yearly.csv,1,R01 2023,age_65p_pct,61087,12.9,12.86838041765126,3.16e-02
+fact_demography_yearly.csv,1,R01 2023,urban_pct,61084,87.3,87.33603890264722,-3.60e-02
+fact_demography_yearly.csv,2,R02 2023,population_total,31,4074063,4074063.1747959973,-1.75e-01
+fact_demography_yearly.csv,2,R02 2023,density_per_km2,,241.68,241.6837515572166,-3.75e-03
+fact_demography_yearly.csv,2,R02 2023,age_0_4_pct,61089,9.0,8.989589769963215,1.04e-02
+fact_demography_yearly.csv,2,R02 2023,age_5_14_pct,61090,14.4,14.350239901642123,4.98e-02
+fact_demography_yearly.csv,2,R02 2023,age_15_64_pct,,57.9,57.907889647128556,-7.89e-03
+fact_demography_yearly.csv,2,R02 2023,age_65p_pct,61091,18.8,18.752280681266097,4.77e-02
+fact_demography_yearly.csv,2,R02 2023,urban_pct,61088,66.3,66.29490170422616,5.10e-03
+fact_demography_yearly.csv,3,R03 2023,population_total,32,2048990,2048990.5853173668,-5.85e-01
+fact_demography_yearly.csv,3,R03 2023,density_per_km2,,68.68,68.68360803558559,-3.61e-03
+fact_demography_yearly.csv,3,R03 2023,age_0_4_pct,61093,8.8,8.82536713019969,-2.54e-02
+fact_demography_yearly.csv,3,R03 2023,age_5_14_pct,61094,13.4,13.439027163185049,-3.90e-02
+fact_demography_yearly.csv,3,R03 2023,age_15_64_pct,,60.1,60.08435428533882,1.56e-02
+fact_demography_yearly.csv,3,R03 2023,age_65p_pct,61095,17.7,17.651251421276438,4.87e-02
+fact_demography_yearly.csv,3,R03 2023,urban_pct,61092,69.3,69.2767503196626,2.32e-02
+fact_demography_yearly.csv,4,R04 2023,population_total,33,19018602,19018602.315263998,-3.15e-01
+fact_demography_yearly.csv,4,R04 2023,density_per_km2,,526.24,526.2363312378253,3.67e-03
+fact_demography_yearly.csv,4,R04 2023,age_0_4_pct,61097,8.1,8.123657723291057,-2.37e-02
+fact_demography_yearly.csv,4,R04 2023,age_5_14_pct,61098,13.2,13.189854774600692,1.01e-02
+fact_demography_yearly.csv,4,R04 2023,age_15_64_pct,,62.2,62.24317548872523,-4.32e-02
+fact_demography_yearly.csv,4,R04 2023,age_65p_pct,61099,16.4,16.443312013383025,-4.33e-02
+fact_demography_yearly.csv,4,R04 2023,urban_pct,61096,76.0,76.04669538158592,-4.67e-02
+fact_demography_yearly.csv,5,R05 2023,population_total,34,19340135,19340135.03503154,-3.50e-02
+fact_demography_yearly.csv,5,R05 2023,density_per_km2,,441.9,441.8996296203208,3.70e-04
+fact_demography_yearly.csv,5,R05 2023,age_0_4_pct,61101,7.8,7.8274695737546285,-2.75e-02
+fact_demography_yearly.csv,5,R05 2023,age_5_14_pct,61102,11.4,11.384052762239019,1.59e-02
+fact_demography_yearly.csv,5,R05 2023,age_15_64_pct,,65.5,65.53424738828879,-3.42e-02
+fact_demography_yearly.csv,5,R05 2023,age_65p_pct,61103,15.3,15.254230275717555,4.58e-02
+fact_demography_yearly.csv,5,R05 2023,urban_pct,61100,61.8,61.796923891229724,3.08e-03
+fact_demography_yearly.csv,6,R06 2023,population_total,35,16321229,16321229.083836054,-8.38e-02
+fact_demography_yearly.csv,6,R06 2023,density_per_km2,,227.51,227.5052829662671,4.72e-03
+fact_demography_yearly.csv,6,R06 2023,age_0_4_pct,61105,8.6,8.594150468762182,5.85e-03
+fact_demography_yearly.csv,6,R06 2023,age_5_14_pct,61106,13.4,13.366114216814987,3.39e-02
+fact_demography_yearly.csv,6,R06 2023,age_15_64_pct,,63.3,63.28366831229126,1.63e-02
+fact_demography_yearly.csv,6,R06 2023,age_65p_pct,61107,14.8,14.756067002131564,4.39e-02
+fact_demography_yearly.csv,6,R06 2023,urban_pct,61104,66.2,66.18762162592685,1.24e-02
+fact_demography_yearly.csv,7,R07 2023,population_total,36,6648584,6648584.368128717,-3.68e-01
+fact_demography_yearly.csv,7,R07 2023,density_per_km2,,302.59,302.58935113756866,6.49e-04
+fact_demography_yearly.csv,7,R07 2023,age_0_4_pct,61109,8.5,8.451215673089763,4.88e-02
+fact_demography_yearly.csv,7,R07 2023,age_5_14_pct,61110,10.3,10.27078845081074,2.92e-02
+fact_demography_yearly.csv,7,R07 2023,age_15_64_pct,,62.6,62.58123246254347,1.88e-02
+fact_demography_yearly.csv,7,R07 2023,age_65p_pct,61111,18.7,18.696763413556024,3.24e-03
+fact_demography_yearly.csv,7,R07 2023,urban_pct,61108,55.7,55.65370518600588,4.63e-02
+fact_demography_yearly.csv,8,R08 2023,population_total,37,2675304,2675304.5889225705,-5.89e-01
+fact_demography_yearly.csv,8,R08 2023,density_per_km2,,54.92,54.92320862904666,-3.21e-03
+fact_demography_yearly.csv,8,R08 2023,age_0_4_pct,61113,5.8,5.757970386040553,4.20e-02
+fact_demography_yearly.csv,8,R08 2023,age_5_14_pct,61114,14.5,14.514977511977392,-1.50e-02
+fact_demography_yearly.csv,8,R08 2023,age_15_64_pct,,68.5,68.48445035509462,1.55e-02
+fact_demography_yearly.csv,8,R08 2023,age_65p_pct,61115,11.2,11.242601746887427,-4.26e-02
+fact_demography_yearly.csv,8,R08 2023,urban_pct,61112,72.6,72.64887920192825,-4.89e-02
+fact_demography_yearly.csv,9,R09 2023,population_total,38,13937274,13937274.109033413,-1.09e-01
+fact_demography_yearly.csv,9,R09 2023,density_per_km2,,251.78,251.77894759661243,1.05e-03
+fact_demography_yearly.csv,9,R09 2023,age_0_4_pct,61117,6.3,6.27658424641999,2.34e-02
+fact_demography_yearly.csv,9,R09 2023,age_5_14_pct,61118,14.8,14.805361641856404,-5.36e-03
+fact_demography_yearly.csv,9,R09 2023,age_15_64_pct,,62.1,62.13219362073615,-3.22e-02
+fact_demography_yearly.csv,9,R09 2023,age_65p_pct,61119,16.8,16.785860490987453,1.41e-02
+fact_demography_yearly.csv,9,R09 2023,urban_pct,61116,48.4,48.41362982921393,-1.36e-02
+fact_demography_yearly.csv,10,R10 2023,population_total,39,9250927,9250927.879800346,-8.80e-01
+fact_demography_yearly.csv,10,R10 2023,density_per_km2,,1033.82,1033.8194964406648,5.04e-04
+fact_demography_yearly.csv,10,R10 2023,age_0_4_pct,61121,6.2,6.195488120714239,4.51e-03
+fact_demography_yearly.csv,10,R10 2023,age_5_14_pct,61122,10.4,10.412196395805292,-1.22e-02
+fact_demography_yearly.csv,10,R10 2023,age_15_64_pct,,69.1,69.07649753326095,2.35e-02
+fact_demography_yearly.csv,10,R10 2023,age_65p_pct,61123,14.3,14.315817950219508,-1.58e-02
+fact_demography_yearly.csv,10,R10 2023,urban_pct,61120,85.8,85.83965660856029,-3.97e-02
+fact_demography_yearly.csv,11,R01 2024,population_total,30,12464861,12464861.156507617,-1.57e-01
+fact_demography_yearly.csv,11,R01 2024,density_per_km2,,218.65,218.65300179800903,-3.00e-03
+fact_demography_yearly.csv,11,R01 2024,age_0_4_pct,61125,7.9,7.882419135295316,1.76e-02
+fact_demography_yearly.csv,11,R01 2024,age_5_14_pct,61126,12.7,12.71337590288839,-1.34e-02
+fact_demography_yearly.csv,11,R01 2024,age_15_64_pct,,67.3,67.25013688062216,4.99e-02
+fact_demography_yearly.csv,11,R01 2024,age_65p_pct,61127,12.2,12.154068081194122,4.59e-02
+fact_demography_yearly.csv,11,R01 2024,urban_pct,61124,64.2,64.15003866525639,5.00e-02
+fact_demography_yearly.csv,12,R02 2024,population_total,31,4074063,4074063.1747959973,-1.75e-01
+fact_demography_yearly.csv,12,R02 2024,density_per_km2,,241.68,241.6837515572166,-3.75e-03
+fact_demography_yearly.csv,12,R02 2024,age_0_4_pct,61129,6.9,6.870986233622876,2.90e-02
+fact_demography_yearly.csv,12,R02 2024,age_5_14_pct,61130,10.6,10.603214101639503,-3.21e-03
+fact_demography_yearly.csv,12,R02 2024,age_15_64_pct,,63.5,63.539785324366285,-3.98e-02
+fact_demography_yearly.csv,12,R02 2024,age_65p_pct,61131,19.0,18.986014340371334,1.40e-02
+fact_demography_yearly.csv,12,R02 2024,urban_pct,61128,40.2,40.234292703922264,-3.43e-02
+fact_demography_yearly.csv,13,R03 2024,population_total,32,2048990,2048990.5853173668,-5.85e-01
+fact_demography_yearly.csv,13,R03 2024,density_per_km2,,68.68,68.68360803558559,-3.61e-03
+fact_demography_yearly.csv,13,R03 2024,age_0_4_pct,61133,8.2,8.21459602950973,-1.46e-02
+fact_demography_yearly.csv,13,R03 2024,age_5_14_pct,61134,10.8,10.78933333788372,1.07e-02
+fact_demography_yearly.csv,13,R03 2024,age_15_64_pct,,72.1,72.07936605402034,2.06e-02
+fact_demography_yearly.csv,13,R03 2024,age_65p_pct,61135,8.9,8.916704578586213,-1.67e-02
+fact_demography_yearly.csv,13,R03 2024,urban_pct,61132,86.1,86.08531652651189,1.47e-02
+fact_demography_yearly.csv,14,R04 2024,population_total,33,19018602,19018602.315263998,-3.15e-01
+fact_demography_yearly.csv,14,R04 2024,density_per_km2,,526.24,526.2363312378253,3.67e-03
+fact_demography_yearly.csv,14,R04 2024,age_0_4_pct,61137,7.9,7.909847076394124,-9.85e-03
+fact_demography_yearly.csv,14,R04 2024,age_5_14_pct,61138,14.5,14.52269634785074,-2.27e-02
+fact_demography_yearly.csv,14,R04 2024,age_15_64_pct,,58.9,58.94500969466218,-4.50e-02
+fact_demography_yearly.csv,14,R04 2024,age_65p_pct,61139,18.6,18.622446881092948,-2.24e-02
+fact_demography_yearly.csv,14,R04 2024,urban_pct,61136,68.2,68.16551168777083,3.45e-02
+fact_demography_yearly.csv,15,R05 2024,population_total,34,19340135,19340135.03503154,-3.50e-02
+fact_demography_yearly.csv,15,R05 2024,density_per_km2,,441.9,441.8996296203208,3.70e-04
+fact_demography_yearly.csv,15,R05 2024,age_0_4_pct,61141,9.0,8.981895800304883,1.81e-02
+fact_demography_yearly.csv,15,R05 2024,age_5_14_pct,61142,10.8,10.783987407886153,1.60e-02
+fact_demography_yearly.csv,15,R05 2024,age_15_64_pct,,62.3,62.3125795354545,-1.26e-02
+fact_demography_yearly.csv,15,R05 2024,age_65p_pct,61143,17.9,17.92153725635445,-2.15e-02
+fact_demography_yearly.csv,15,R05 2024,urban_pct,61140,47.8,47.766379038837705,3.36e-02
+fact_demography_yearly.csv,16,R06 2024,population_total,35,16321229,16321229.083836054,-8.38e-02
+fact_demography_yearly.csv,16,R06 2024,density_per_km2,,227.51,227.5052829662671,4.72e-03
+fact_demography_yearly.csv,16,R06 2024,age_0_4_pct,61145,7.7,7.713145896962863,-1.31e-02
+fact_demography_yearly.csv,16,R06 2024,age_5_14_pct,61146,13.0,13.01985888576258,-1.99e-02
+fact_demography_yearly.csv,16,R06 2024,age_15_64_pct,,61.0,60.961128666066486,3.89e-02
+fact_demography_yearly.csv,16,R06 2024,age_65p_pct,61147,18.3,18.305866551208084,-5.87e-03
+fact_demography_yearly.csv,16,R06 2024,urban_pct,61144,69.3,69.34727780517005,-4.73e-02
+fact_demography_yearly.csv,17,R07 2024,population_total,36,6648584,6648584.368128717,-3.68e-01
+fact_demography_yearly.csv,17,R07 2024,density_per_km2,,302.59,302.58935113756866,6.49e-04
+fact_demography_yearly.csv,17,R07 2024,age_0_4_pct,61149,8.4,8.394655285922799,5.34e-03
+fact_demography_yearly.csv,17,R07 2024,age_5_14_pct,61150,10.8,10.77183989369188,2.82e-02
+fact_demography_yearly.csv,17,R07 2024,age_15_64_pct,,62.6,62.56631732068388,3.37e-02
+fact_demography_yearly.csv,17,R07 2024,age_65p_pct,61151,18.3,18.267187499701446,3.28e-02
+fact_demography_yearly.csv,17,R07 2024,urban_pct,61148,71.9,71.85488411940295,4.51e-02
+fact_demography_yearly.csv,18,R08 2024,population_total,37,2675304,2675304.5889225705,-5.89e-01
+fact_demography_yearly.csv,18,R08 2024,density_per_km2,,54.92,54.92320862904666,-3.21e-03
+fact_demography_yearly.csv,18,R08 2024,age_0_4_pct,61153,7.6,7.646027179978722,-4.60e-02
+fact_demography_yearly.csv,18,R08 2024,age_5_14_pct,61154,14.9,14.881805521497224,1.82e-02
+fact_demography_yearly.csv,18,R08 2024,age_15_64_pct,,67.6,67.61368129720937,-1.37e-02
+fact_demography_yearly.csv,18,R08 2024,age_65p_pct,61155,9.9,9.858486001314693,4.15e-02
+fact_demography_yearly.csv,18,R08 2024,urban_pct,61152,89.6,89.64766602109802,-4.77e-02
+fact_demography_yearly.csv,19,R09 2024,population_total,38,13937274,13937274.109033413,-1.09e-01
+fact_demography_yearly.csv,19,R09 2024,density_per_km2,,251.78,251.77894759661243,1.05e-03
+fact_demography_yearly.csv,19,R09 2024,age_0_4_pct,61157,5.7,5.676187933479173,2.38e-02
+fact_demography_yearly.csv,19,R09 2024,age_5_14_pct,61158,12.6,12.57971381674124,2.03e-02
+fact_demography_yearly.csv,19,R09 2024,age_15_64_pct,,66.1,66.11164336069464,-1.16e-02
+fact_demography_yearly.csv,19,R09 2024,age_65p_pct,61159,15.6,15.63245488908496,-3.25e-02
+fact_demography_yearly.csv,19,R09 2024,urban_pct,61156,81.5,81.46415601732235,3.58e-02
+fact_demography_yearly.csv,20,R10 2024,population_total,39,9250927,9250927.879800346,-8.80e-01
+fact_demography_yearly.csv,20,R10 2024,density_per_km2,,1033.82,1033.8194964406648,5.04e-04
+fact_demography_yearly.csv,20,R10 2024,age_0_4_pct,61161,7.7,7.683443767408245,1.66e-02
+fact_demography_yearly.csv,20,R10 2024,age_5_14_pct,61162,11.6,11.604623465122607,-4.62e-03
+fact_demography_yearly.csv,20,R10 2024,age_15_64_pct,,61.1,61.05355850636403,4.64e-02
+fact_demography_yearly.csv,20,R10 2024,age_65p_pct,61163,19.7,19.65837426110511,4.16e-02
+fact_demography_yearly.csv,20,R10 2024,urban_pct,61160,73.0,73.01311259467744,-1.31e-02
+fact_actions_weekly.csv,1,R01 2023-01-22 mask,coverage_pct,66502,37.89184070653463,37.89184070653463,0
+fact_actions_weekly.csv,2,R01 2023-02-05 school_close,coverage_pct,66507,90.80495083986972,90.80495083986972,0
+fact_actions_weekly.csv,3,R01 2023-02-12 school_close,coverage_pct,66510,94.14915457448143,94.14915457448143,0
+fact_actions_weekly.csv,4,R01 2023-03-19 mask,coverage_pct,66522,65.04256351889646,65.04256351889646,0
+fact_actions_weekly.csv,5,R01 2023-04-16 mask,coverage_pct,66532,76.2863011660182,76.2863011660182,0
+fact_actions_weekly.csv,6,R01 2023-04-23 travel_limit,coverage_pct,66536,32.260077472217894,32.260077472217894,0
+fact_actions_weekly.csv,7,R01 2023-05-14 travel_limit,coverage_pct,66543,21.39636862573136,21.39636862573136,0
+fact_actions_weekly.csv,8,R01 2023-06-04 vector_control,coverage_pct,66551,23.2125087538614,23.2125087538614,0
+fact_actions_weekly.csv,9,R01 2023-06-18 vector_control,coverage_pct,66559,55.051132504745894,55.051132504745894,0
+fact_actions_weekly.csv,10,R01 2023-07-09 vector_control,coverage_pct,66570,47.90461316889067,47.90461316889067,0
+fact_actions_weekly.csv,11,R01 2023-07-16 vector_control,coverage_pct,66575,69.23476163605392,69.23476163605392,0
+fact_actions_weekly.csv,12,R01 2023-07-23 mask,coverage_pct,66579,37.92109766315417,37.92109766315417,0
+fact_actions_weekly.csv,13,R01 2023-07-30 school_close,coverage_pct,66583,66.16861187017172,66.16861187017172,0
+fact_actions_weekly.csv,14,R01 2023-08-06 school_close,coverage_pct,66587,60.49521655002512,60.49521655002512,0
+fact_actions_weekly.csv,15,R01 2023-08-06 vector_control,coverage_pct,66590,23.924766569523786,23.924766569523786,0
+fact_actions_weekly.csv,16,R01 2023-08-13 school_close,coverage_pct,66593,84.85610973788437,84.85610973788437,0
+fact_actions_weekly.csv,17,R01 2023-08-13 vector_control,coverage_pct,66596,59.251947953962194,59.251947953962194,0
+fact_actions_weekly.csv,18,R01 2023-08-20 vector_control,coverage_pct,66601,47.561641153908305,47.561641153908305,0
+fact_actions_weekly.csv,20,R01 2023-10-01 mask,coverage_pct,66619,53.58009039116235,53.58009039116235,0
+fact_actions_weekly.csv,29,R01 2023-11-26 mask,coverage_pct,66645,50.70794363189885,50.70794363189885,0
+fact_actions_weekly.csv,32,R01 2023-12-24 mask,coverage_pct,66657,67.8159892842204,67.8159892842204,0
+fact_actions_weekly.csv,33,R01 2024-01-21 travel_limit,coverage_pct,66667,15.61106233500512,15.61106233500512,0
+fact_actions_weekly.csv,34,R01 2024-02-04 school_close,coverage_pct,66671,79.69365086479175,79.69365086479175,0
+fact_actions_weekly.csv,35,R01 2024-02-11 mask,coverage_pct,66675,21.258172985318918,21.258172985318918,0
+fact_actions_weekly.csv,36,R01 2024-02-11 school_close,coverage_pct,66676,60.281137359466086,60.281137359466086,0
+fact_actions_weekly.csv,37,R01 2024-03-03 mask,coverage_pct,66684,70.80072287322011,70.80072287322011,0
+fact_actions_weekly.csv,38,R01 2024-03-17 mask,coverage_pct,66690,47.79098754366678,47.79098754366678,0
+fact_actions_weekly.csv,39,R01 2024-04-21 mask,coverage_pct,66702,51.68648088523965,51.68648088523965,0
+fact_actions_weekly.csv,40,R01 2024-04-28 mask,coverage_pct,66706,74.00953919907587,74.00953919907587,0
+fact_actions_weekly.csv,41,R01 2024-05-19 travel_limit,coverage_pct,66714,31.598695008567393,31.598695008567393,0
+fact_actions_weekly.csv,42,R01 2024-06-02 mask,coverage_pct,66719,36.02795472028134,36.02795472028134,0
+fact_actions_weekly.csv,43,R01 2024-06-02 vector_control,coverage_pct,66722,24.830949221223364,24.830949221223364,0
+fact_actions_weekly.csv,44,R01 2024-06-09 vector_control,coverage_pct,66727,39.409888217151256,39.409888217151256,0
+fact_actions_weekly.csv,45,R01 2024-06-16 travel_limit,coverage_pct,66732,13.982138444847703,13.982138444847703,0
+fact_actions_weekly.csv,46,R01 2024-06-30 vector_control,coverage_pct,66739,65.67098485727989,65.67098485727989,0
+fact_actions_weekly.csv,47,R01 2024-07-07 vector_control,coverage_pct,66744,51.605550748001825,51.605550748001825,0
+fact_actions_weekly.csv,48,R01 2024-07-14 vector_control,coverage_pct,66749,27.162407773486674,27.162407773486674,0
+fact_actions_weekly.csv,49,R01 2024-07-21 vector_control,coverage_pct,66754,25.924357271122005,25.924357271122005,0
+fact_actions_weekly.csv,50,R01 2024-07-28 school_close,coverage_pct,66757,67.05985544935413,67.05985544935413,0
+fact_actions_weekly.csv,51,R01 2024-07-28 vector_control,coverage_pct,66760,58.62934791977474,58.62934791977474,0
+fact_actions_weekly.csv,52,R01 2024-08-04 school_close,coverage_pct,66763,85.89693690113184,85.89693690113184,0
+fact_actions_weekly.csv,53,R01 2024-08-04 vector_control,coverage_pct,66766,27.941737540289132,27.941737540289132,0
+fact_actions_weekly.csv,54,R01 2024-08-11 school_close,coverage_pct,66769,76.09665946356853,76.09665946356853,0
+fact_actions_weekly.csv,55,R01 2024-08-11 vector_control,coverage_pct,66772,34.416764544483705,34.416764544483705,0
+fact_actions_weekly.csv,56,R01 2024-08-18 mask,coverage_pct,66776,76.95485946426444,76.95485946426444,0
+fact_actions_weekly.csv,57,R01 2024-08-25 mask,coverage_pct,66781,24.997313902891584,24.997313902891584,0
+fact_actions_weekly.csv,58,R01 2024-08-25 vector_control,coverage_pct,66784,52.317177364892636,52.317177364892636,0
+fact_actions_weekly.csv,59,R01 2024-09-01 vector_control,coverage_pct,66789,43.589784914776494,43.589784914776494,0
+fact_actions_weekly.csv,71,R02 2023-02-05 school_close,coverage_pct,66848,74.45152132403231,74.45152132403231,0
+fact_actions_weekly.csv,72,R02 2023-02-12 school_close,coverage_pct,66851,74.3669643029901,74.3669643029901,0
+fact_actions_weekly.csv,73,R02 2023-03-12 mask,coverage_pct,66861,21.17751867999699,21.17751867999699,0
+fact_actions_weekly.csv,74,R02 2023-03-26 mask,coverage_pct,66867,79.59979941040888,79.59979941040888,0
+fact_actions_weekly.csv,75,R02 2023-05-07 mask,coverage_pct,66881,37.96089483353295,37.96089483353295,0
+fact_actions_weekly.csv,76,R02 2023-05-21 mask,coverage_pct,66887,54.350377544109314,54.350377544109314,0
+fact_actions_weekly.csv,77,R02 2023-06-11 vector_control,coverage_pct,66897,68.36549126218213,68.36549126218213,0
+fact_actions_weekly.csv,78,R02 2023-07-09 vector_control,coverage_pct,66911,47.447923621010375,47.447923621010375,0
+fact_actions_weekly.csv,79,R02 2023-07-23 vector_control,coverage_pct,66919,26.1505736943312,26.1505736943312,0
+fact_actions_weekly.csv,80,R02 2023-07-30 school_close,coverage_pct,66922,91.878016308692,91.878016308692,0
+fact_actions_weekly.csv,81,R02 2023-08-06 mask,coverage_pct,66927,32.11174368024869,32.11174368024869,0
+fact_actions_weekly.csv,82,R02 2023-08-06 school_close,coverage_pct,66928,90.49666646661613,90.49666646661613,0
+fact_actions_weekly.csv,83,R02 2023-08-13 school_close,coverage_pct,66932,62.42578592320045,62.42578592320045,0
+fact_actions_weekly.csv,84,R02 2023-08-20 travel_limit,coverage_pct,66938,20.29178453151934,20.29178453151934,0
+fact_actions_weekly.csv,85,R02 2023-09-10 vector_control,coverage_pct,66948,29.6698482125653,29.6698482125653,0
+fact_actions_weekly.csv,86,R02 2023-09-24 mask,coverage_pct,66954,72.68969593208921,72.68969593208921,0
+fact_actions_weekly.csv,89,R02 2023-10-01 travel_limit,coverage_pct,66960,14.263138990227034,14.263138990227034,0
+fact_actions_weekly.csv,99,R02 2023-12-10 travel_limit,coverage_pct,66990,24.13193396597812,24.13193396597812,0
+fact_actions_weekly.csv,100,R02 2024-02-04 school_close,coverage_pct,67006,87.4469094379813,87.4469094379813,0
+fact_actions_weekly.csv,101,R02 2024-02-11 school_close,coverage_pct,67009,70.21594068323553,70.21594068323553,0
+fact_actions_weekly.csv,102,R02 2024-04-07 mask,coverage_pct,67027,32.4245983830635,32.4245983830635,0
+fact_actions_weekly.csv,103,R02 2024-05-26 travel_limit,coverage_pct,67043,10.07698472147541,10.07698472147541,0
+fact_actions_weekly.csv,104,R02 2024-06-09 vector_control,coverage_pct,67050,46.48503127114765,46.48503127114765,0
+fact_actions_weekly.csv,105,R02 2024-06-16 vector_control,coverage_pct,67055,55.5780897869507,55.5780897869507,0
+fact_actions_weekly.csv,106,R02 2024-06-30 travel_limit,coverage_pct,67063,28.97066878535103,28.97066878535103,0
+fact_actions_weekly.csv,107,R02 2024-07-14 vector_control,coverage_pct,67070,58.677586421169096,58.677586421169096,0
+fact_actions_weekly.csv,108,R02 2024-07-21 vector_control,coverage_pct,67075,32.9798256378893,32.9798256378893,0
+fact_actions_weekly.csv,109,R02 2024-07-28 school_close,coverage_pct,67078,60.76420667150889,60.76420667150889,0
+fact_actions_weekly.csv,110,R02 2024-08-04 school_close,coverage_pct,67082,61.27041268617803,61.27041268617803,0
+fact_actions_weekly.csv,111,R02 2024-08-11 school_close,coverage_pct,67086,76.46579546103486,76.46579546103486,0
+fact_actions_weekly.csv,112,R02 2024-08-11 vector_control,coverage_pct,67089,62.33520943198973,62.33520943198973,0
+fact_actions_weekly.csv,113,R02 2024-08-18 vector_control,coverage_pct,67094,24.210196685379692,24.210196685379692,0
+fact_actions_weekly.csv,114,R02 2024-09-08 vector_control,coverage_pct,67105,63.510743940184064,63.510743940184064,0
+fact_actions_weekly.csv,115,R02 2024-09-08 travel_limit,coverage_pct,67107,42.0968462127218,42.0968462127218,0
+fact_actions_weekly.csv,127,R02 2024-12-22 travel_limit,coverage_pct,67149,17.991882736532673,17.991882736532673,0
+fact_actions_weekly.csv,128,R03 2023-01-22 travel_limit,coverage_pct,67160,18.138303420872415,18.138303420872415,0
+fact_actions_weekly.csv,129,R03 2023-02-05 school_close,coverage_pct,67164,72.82787087303353,72.82787087303353,0
+fact_actions_weekly.csv,130,R03 2023-02-12 school_close,coverage_pct,67167,77.57625684682928,77.57625684682928,0
+fact_actions_weekly.csv,131,R03 2023-03-12 mask,coverage_pct,67177,65.661253141918,65.661253141918,0
+fact_actions_weekly.csv,132,R03 2023-03-26 mask,coverage_pct,67183,76.17580613799899,76.17580613799899,0
+fact_actions_weekly.csv,133,R03 2023-04-16 mask,coverage_pct,67191,59.91222209090745,59.91222209090745,0
+fact_actions_weekly.csv,134,R03 2023-05-21 mask,coverage_pct,67203,66.67107174146574,66.67107174146574,0
+fact_actions_weekly.csv,135,R03 2023-06-04 vector_control,coverage_pct,67210,43.26415453382597,43.26415453382597,0
+fact_actions_weekly.csv,136,R03 2023-06-11 vector_control,coverage_pct,67215,45.25636834382877,45.25636834382877,0
+fact_actions_weekly.csv,137,R03 2023-06-18 vector_control,coverage_pct,67220,30.10710801119259,30.10710801119259,0
+fact_actions_weekly.csv,138,R03 2023-06-18 travel_limit,coverage_pct,67222,22.630865284721008,22.630865284721008,0
+fact_actions_weekly.csv,139,R03 2023-07-09 vector_control,coverage_pct,67232,49.17402842683141,49.17402842683141,0
+fact_actions_weekly.csv,140,R03 2023-07-30 school_close,coverage_pct,67241,84.53234349800192,84.53234349800192,0
+fact_actions_weekly.csv,141,R03 2023-07-30 vector_control,coverage_pct,67244,20.526035417137848,20.526035417137848,0
+fact_actions_weekly.csv,142,R03 2023-08-06 school_close,coverage_pct,67247,67.57544733378772,67.57544733378772,0
+fact_actions_weekly.csv,143,R03 2023-08-13 school_close,coverage_pct,67251,61.832864382892474,61.832864382892474,0
+fact_actions_weekly.csv,144,R03 2023-08-20 travel_limit,coverage_pct,67257,12.61115031031479,12.61115031031479,0
+fact_actions_weekly.csv,145,R03 2023-08-27 vector_control,coverage_pct,67261,25.392849056145483,25.392849056145483,0
+fact_actions_weekly.csv,146,R03 2023-09-03 vector_control,coverage_pct,67266,63.159384893575066,63.159384893575066,0
+fact_actions_weekly.csv,147,R03 2023-09-10 vector_control,coverage_pct,67271,38.836493007291125,38.836493007291125,0
+fact_actions_weekly.csv,148,R03 2023-09-17 mask,coverage_pct,67275,33.944145529597805,33.944145529597805,0
+fact_actions_weekly.csv,160,R03 2023-12-10 travel_limit,coverage_pct,67312,40.85887898904953,40.85887898904953,0
+fact_actions_weekly.csv,161,R03 2023-12-17 mask,coverage_pct,67315,40.65283470469342,40.65283470469342,0
+fact_actions_weekly.csv,162,R03 2023-12-31 travel_limit,coverage_pct,67321,46.854743226376854,46.854743226376854,0
+fact_actions_weekly.csv,163,R03 2024-01-14 mask,coverage_pct,67326,58.012843715189476,58.012843715189476,0
+fact_actions_weekly.csv,164,R03 2024-02-04 school_close,coverage_pct,67333,79.15292714306081,79.15292714306081,0
+fact_actions_weekly.csv,165,R03 2024-02-11 school_close,coverage_pct,67336,90.34994007881252,90.34994007881252,0
+fact_actions_weekly.csv,166,R03 2024-02-25 travel_limit,coverage_pct,67342,40.3526053834162,40.3526053834162,0
+fact_actions_weekly.csv,167,R03 2024-04-21 travel_limit,coverage_pct,67359,12.073207220264974,12.073207220264974,0
+fact_actions_weekly.csv,168,R03 2024-05-19 mask,coverage_pct,67368,49.96032532771102,49.96032532771102,0
+fact_actions_weekly.csv,169,R03 2024-06-02 mask,coverage_pct,67374,40.19195270968384,40.19195270968384,0
+fact_actions_weekly.csv,170,R03 2024-06-09 vector_control,coverage_pct,67380,39.3134518972169,39.3134518972169,0
+fact_actions_weekly.csv,171,R03 2024-06-23 mask,coverage_pct,67387,58.71820466706471,58.71820466706471,0
+fact_actions_weekly.csv,172,R03 2024-07-07 vector_control,coverage_pct,67396,60.25833283492021,60.25833283492021,0
+fact_actions_weekly.csv,173,R03 2024-07-14 mask,coverage_pct,67400,28.2970910758431,28.2970910758431,0
+fact_actions_weekly.csv,174,R03 2024-07-28 school_close,coverage_pct,67407,84.37761509006418,84.37761509006418,0
+fact_actions_weekly.csv,175,R03 2024-07-28 vector_control,coverage_pct,67410,26.60538611284165,26.60538611284165,0
+fact_actions_weekly.csv,176,R03 2024-08-04 school_close,coverage_pct,67413,81.12088152457251,81.12088152457251,0
+fact_actions_weekly.csv,177,R03 2024-08-11 school_close,coverage_pct,67417,82.59256624900763,82.59256624900763,0
+fact_actions_weekly.csv,178,R03 2024-08-11 vector_control,coverage_pct,67420,35.54561856350472,35.54561856350472,0
+fact_actions_weekly.csv,179,R03 2024-08-25 mask,coverage_pct,67427,25.90210208521208,25.90210208521208,0
+fact_actions_weekly.csv,180,R03 2024-09-08 vector_control,coverage_pct,67436,21.485256551875132,21.485256551875132,0
+fact_actions_weekly.csv,192,R03 2024-12-08 mask,coverage_pct,67475,50.006846827524114,50.006846827524114,0
+fact_actions_weekly.csv,193,R04 2023-02-05 school_close,coverage_pct,67494,71.27853868093113,71.27853868093113,0
+fact_actions_weekly.csv,194,R04 2023-02-12 school_close,coverage_pct,67497,75.52913480767086,75.52913480767086,0
+fact_actions_weekly.csv,195,R04 2023-03-05 mask,coverage_pct,67505,76.28600910477897,76.28600910477897,0
+fact_actions_weekly.csv,196,R04 2023-03-12 mask,coverage_pct,67509,60.16070823772018,60.16070823772018,0
+fact_actions_weekly.csv,197,R04 2023-04-02 mask,coverage_pct,67517,78.04056660626598,78.04056660626598,0
+fact_actions_weekly.csv,198,R04 2023-06-04 vector_control,coverage_pct,67538,48.33118259902958,48.33118259902958,0
+fact_actions_weekly.csv,199,R04 2023-06-11 vector_control,coverage_pct,67543,46.54653739272088,46.54653739272088,0
+fact_actions_weekly.csv,200,R04 2023-06-11 travel_limit,coverage_pct,67545,39.643133996494356,39.643133996494356,0
+fact_actions_weekly.csv,201,R04 2023-06-25 vector_control,coverage_pct,67552,37.424336114370476,37.424336114370476,0
+fact_actions_weekly.csv,202,R04 2023-07-02 vector_control,coverage_pct,67557,64.0897971335978,64.0897971335978,0
+fact_actions_weekly.csv,203,R04 2023-07-02 travel_limit,coverage_pct,67559,41.04012774363397,41.04012774363397,0
+fact_actions_weekly.csv,204,R04 2023-07-09 mask,coverage_pct,67562,56.77926330933668,56.77926330933668,0
+fact_actions_weekly.csv,205,R04 2023-07-09 vector_control,coverage_pct,67565,45.3323051987812,45.3323051987812,0
+fact_actions_weekly.csv,206,R04 2023-07-16 travel_limit,coverage_pct,67570,23.77129234777785,23.77129234777785,0
+fact_actions_weekly.csv,207,R04 2023-07-30 mask,coverage_pct,67576,44.78081748417606,44.78081748417606,0
+fact_actions_weekly.csv,208,R04 2023-07-30 school_close,coverage_pct,67577,71.56355118419674,71.56355118419674,0
+fact_actions_weekly.csv,209,R04 2023-08-06 school_close,coverage_pct,67581,89.51622075658517,89.51622075658517,0
+fact_actions_weekly.csv,210,R04 2023-08-13 school_close,coverage_pct,67585,87.18955106399866,87.18955106399866,0
+fact_actions_weekly.csv,211,R04 2023-08-13 vector_control,coverage_pct,67588,22.35869525343085,22.35869525343085,0
+fact_actions_weekly.csv,212,R04 2023-08-20 mask,coverage_pct,67592,61.83946143523862,61.83946143523862,0
+fact_actions_weekly.csv,213,R04 2023-08-20 vector_control,coverage_pct,67595,55.360419625568774,55.360419625568774,0
+fact_actions_weekly.csv,214,R04 2023-08-27 vector_control,coverage_pct,67600,51.06153732078769,51.06153732078769,0
+fact_actions_weekly.csv,215,R04 2023-09-03 vector_control,coverage_pct,67605,46.87707036429809,46.87707036429809,0
+fact_actions_weekly.csv,218,R04 2023-10-08 mask,coverage_pct,67620,22.044986902196346,22.044986902196346,0
+fact_actions_weekly.csv,228,R04 2023-12-24 mask,coverage_pct,67653,55.38161084473747,55.38161084473747,0
+fact_actions_weekly.csv,229,R04 2023-12-31 mask,coverage_pct,67657,21.45044738911909,21.45044738911909,0
+fact_actions_weekly.csv,230,R04 2024-01-14 mask,coverage_pct,67663,39.733582090551664,39.733582090551664,0
+fact_actions_weekly.csv,231,R04 2024-02-04 school_close,coverage_pct,67670,86.53828352309678,86.53828352309678,0
+fact_actions_weekly.csv,232,R04 2024-02-11 school_close,coverage_pct,67673,71.43476899752851,71.43476899752851,0
+fact_actions_weekly.csv,233,R04 2024-03-17 travel_limit,coverage_pct,67685,35.06065667694925,35.06065667694925,0
+fact_actions_weekly.csv,234,R04 2024-05-05 mask,coverage_pct,67700,33.93897991171593,33.93897991171593,0
+fact_actions_weekly.csv,235,R04 2024-06-09 travel_limit,coverage_pct,67714,34.92406449471944,34.92406449471944,0
+fact_actions_weekly.csv,236,R04 2024-06-23 vector_control,coverage_pct,67721,59.61877751893195,59.61877751893195,0
+fact_actions_weekly.csv,237,R04 2024-06-30 vector_control,coverage_pct,67726,38.84347441976611,38.84347441976611,0
+fact_actions_weekly.csv,238,R04 2024-07-07 mask,coverage_pct,67730,39.58688392709696,39.58688392709696,0
+fact_actions_weekly.csv,239,R04 2024-07-14 vector_control,coverage_pct,67736,55.1479880387206,55.1479880387206,0
+fact_actions_weekly.csv,240,R04 2024-07-28 school_close,coverage_pct,67742,74.93462296166635,74.93462296166635,0
+fact_actions_weekly.csv,241,R04 2024-07-28 vector_control,coverage_pct,67745,29.759412774831855,29.759412774831855,0
+fact_actions_weekly.csv,242,R04 2024-08-04 mask,coverage_pct,67749,64.63594063397917,64.63594063397917,0
+fact_actions_weekly.csv,243,R04 2024-08-04 school_close,coverage_pct,67750,76.0016979080965,76.0016979080965,0
+fact_actions_weekly.csv,244,R04 2024-08-11 school_close,coverage_pct,67754,81.24378500616442,81.24378500616442,0
+fact_actions_weekly.csv,245,R04 2024-08-18 mask,coverage_pct,67759,51.147596345799386,51.147596345799386,0
+fact_actions_weekly.csv,246,R04 2024-08-18 vector_control,coverage_pct,67762,52.71060996364585,52.71060996364585,0
+fact_actions_weekly.csv,247,R04 2024-09-01 mask,coverage_pct,67769,23.732875898420996,23.732875898420996,0
+fact_actions_weekly.csv,248,R04 2024-09-01 vector_control,coverage_pct,67772,52.22363487548502,52.22363487548502,0
+fact_actions_weekly.csv,249,R04 2024-09-15 mask,coverage_pct,67779,57.788335893464215,57.788335893464215,0
+fact_actions_weekly.csv,260,R04 2024-12-01 mask,coverage_pct,67813,30.979567931961114,30.979567931961114,0
+fact_actions_weekly.csv,262,R05 2023-01-08 travel_limit,coverage_pct,67828,45.37437258068083,45.37437258068083,0
+fact_actions_weekly.csv,263,R05 2023-01-15 travel_limit,coverage_pct,67831,28.619752854940298,28.619752854940298,0
+fact_actions_weekly.csv,264,R05 2023-02-05 school_close,coverage_pct,67837,79.89621789124331,79.89621789124331,0
+fact_actions_weekly.csv,265,R05 2023-02-05 travel_limit,coverage_pct,67839,13.635028299677465,13.635028299677465,0
+fact_actions_weekly.csv,266,R05 2023-02-12 school_close,coverage_pct,67841,61.15504959695245,61.15504959695245,0
+fact_actions_weekly.csv,267,R05 2023-03-05 travel_limit,coverage_pct,67849,38.844872000250945,38.844872000250945,0
+fact_actions_weekly.csv,268,R05 2023-05-14 travel_limit,coverage_pct,67870,37.27347586945599,37.27347586945599,0
+fact_actions_weekly.csv,269,R05 2023-06-11 mask,coverage_pct,67880,33.5464306149512,33.5464306149512,0
+fact_actions_weekly.csv,270,R05 2023-06-25 mask,coverage_pct,67888,74.59207052861663,74.59207052861663,0
+fact_actions_weekly.csv,271,R05 2023-06-25 vector_control,coverage_pct,67891,52.25979425227767,52.25979425227767,0
+fact_actions_weekly.csv,272,R05 2023-07-16 vector_control,coverage_pct,67902,20.059946222658496,20.059946222658496,0
+fact_actions_weekly.csv,273,R05 2023-07-16 travel_limit,coverage_pct,67904,35.026654472133885,35.026654472133885,0
+fact_actions_weekly.csv,274,R05 2023-07-23 vector_control,coverage_pct,67908,40.39011987076302,40.39011987076302,0
+fact_actions_weekly.csv,275,R05 2023-07-30 school_close,coverage_pct,67911,63.31288145450735,63.31288145450735,0
+fact_actions_weekly.csv,276,R05 2023-07-30 vector_control,coverage_pct,67914,56.50804816831855,56.50804816831855,0
+fact_actions_weekly.csv,277,R05 2023-08-06 school_close,coverage_pct,67917,64.66426162505545,64.66426162505545,0
+fact_actions_weekly.csv,278,R05 2023-08-13 school_close,coverage_pct,67921,63.530906308464296,63.530906308464296,0
+fact_actions_weekly.csv,279,R05 2023-08-13 vector_control,coverage_pct,67924,47.037521252602076,47.037521252602076,0
+fact_actions_weekly.csv,280,R05 2023-08-27 vector_control,coverage_pct,67932,27.10492717226051,27.10492717226051,0
+fact_actions_weekly.csv,281,R05 2023-09-03 vector_control,coverage_pct,67937,39.71782182461718,39.71782182461718,0
+fact_actions_weekly.csv,283,R05 2023-09-24 travel_limit,coverage_pct,67947,24.228092801287456,24.228092801287456,0
+fact_actions_weekly.csv,284,R05 2023-10-01 mask,coverage_pct,67950,71.90542556602496,71.90542556602496,0
+fact_actions_weekly.csv,294,R05 2023-12-03 mask,coverage_pct,67979,62.2955400385316,62.2955400385316,0
+fact_actions_weekly.csv,296,R05 2024-02-04 school_close,coverage_pct,67999,70.77724168959482,70.77724168959482,0
+fact_actions_weekly.csv,297,R05 2024-02-11 school_close,coverage_pct,68002,64.70222768038606,64.70222768038606,0
+fact_actions_weekly.csv,298,R05 2024-02-11 travel_limit,coverage_pct,68004,11.187094562626697,11.187094562626697,0
+fact_actions_weekly.csv,299,R05 2024-03-03 mask,coverage_pct,68011,52.34404381271887,52.34404381271887,0
+fact_actions_weekly.csv,300,R05 2024-03-31 mask,coverage_pct,68021,66.9637140431193,66.9637140431193,0
+fact_actions_weekly.csv,301,R05 2024-04-07 travel_limit,coverage_pct,68025,33.00666764498976,33.00666764498976,0
+fact_actions_weekly.csv,302,R05 2024-05-12 mask,coverage_pct,68036,26.88862926786811,26.88862926786811,0
+fact_actions_weekly.csv,303,R05 2024-06-30 vector_control,coverage_pct,68057,44.979337241592745,44.979337241592745,0
+fact_actions_weekly.csv,304,R05 2024-07-07 vector_control,coverage_pct,68062,21.739676685148968,21.739676685148968,0
+fact_actions_weekly.csv,305,R05 2024-07-14 vector_control,coverage_pct,68067,61.116978588984615,61.116978588984615,0
+fact_actions_weekly.csv,306,R05 2024-07-28 school_close,coverage_pct,68073,72.6906467042969,72.6906467042969,0
+fact_actions_weekly.csv,307,R05 2024-08-04 mask,coverage_pct,68078,48.10574616905795,48.10574616905795,0
+fact_actions_weekly.csv,308,R05 2024-08-04 school_close,coverage_pct,68079,62.740106144269724,62.740106144269724,0
+fact_actions_weekly.csv,309,R05 2024-08-04 vector_control,coverage_pct,68082,61.11048107818182,61.11048107818182,0
+fact_actions_weekly.csv,310,R05 2024-08-11 school_close,coverage_pct,68085,71.63749779388185,71.63749779388185,0
+fact_actions_weekly.csv,311,R05 2024-08-11 vector_control,coverage_pct,68088,20.376406845356176,20.376406845356176,0
+fact_actions_weekly.csv,312,R05 2024-08-18 vector_control,coverage_pct,68093,65.27601026533726,65.27601026533726,0
+fact_actions_weekly.csv,313,R05 2024-08-18 travel_limit,coverage_pct,68095,35.13658666849028,35.13658666849028,0
+fact_actions_weekly.csv,314,R05 2024-08-25 vector_control,coverage_pct,68099,60.92608217323818,60.92608217323818,0
+fact_actions_weekly.csv,321,R05 2024-10-27 travel_limit,coverage_pct,68127,28.20577028662216,28.20577028662216,0
+fact_actions_weekly.csv,324,R05 2024-11-17 mask,coverage_pct,68136,66.49394685186384,66.49394685186384,0
+fact_actions_weekly.csv,328,R05 2024-12-22 mask,coverage_pct,68151,33.99247478614861,33.99247478614861,0
+fact_actions_weekly.csv,329,R05 2024-12-29 mask,coverage_pct,68155,64.34677592648103,64.34677592648103,0
+fact_actions_weekly.csv,330,R06 2023-02-05 mask,coverage_pct,68169,32.395559301699016,32.395559301699016,0
+fact_actions_weekly.csv,331,R06 2023-02-05 school_close,coverage_pct,68170,94.47776792073509,94.47776792073509,0
+fact_actions_weekly.csv,332,R06 2023-02-12 school_close,coverage_pct,68173,84.3618428545941,84.3618428545941,0
+fact_actions_weekly.csv,333,R06 2023-04-02 mask,coverage_pct,68189,53.88630701932526,53.88630701932526,0
+fact_actions_weekly.csv,334,R06 2023-06-11 vector_control,coverage_pct,68213,53.92242023853868,53.92242023853868,0
+fact_actions_weekly.csv,335,R06 2023-06-18 vector_control,coverage_pct,68218,33.85007929254213,33.85007929254213,0
+fact_actions_weekly.csv,336,R06 2023-07-23 vector_control,coverage_pct,68235,68.04565354791275,68.04565354791275,0
+fact_actions_weekly.csv,337,R06 2023-07-30 school_close,coverage_pct,68238,69.33376212981702,69.33376212981702,0
+fact_actions_weekly.csv,338,R06 2023-07-30 vector_control,coverage_pct,68241,56.159382829212205,56.159382829212205,0
+fact_actions_weekly.csv,339,R06 2023-08-06 mask,coverage_pct,68245,75.89564910165751,75.89564910165751,0
+fact_actions_weekly.csv,340,R06 2023-08-06 school_close,coverage_pct,68246,75.41318592825974,75.41318592825974,0
+fact_actions_weekly.csv,341,R06 2023-08-06 vector_control,coverage_pct,68249,35.09351499186399,35.09351499186399,0
+fact_actions_weekly.csv,342,R06 2023-08-13 school_close,coverage_pct,68252,71.62755077215688,71.62755077215688,0
+fact_actions_weekly.csv,343,R06 2023-08-13 vector_control,coverage_pct,68255,28.510138825984725,28.510138825984725,0
+fact_actions_weekly.csv,344,R06 2023-08-20 vector_control,coverage_pct,68260,62.44127741123339,62.44127741123339,0
+fact_actions_weekly.csv,345,R06 2023-08-27 vector_control,coverage_pct,68265,51.10476883457021,51.10476883457021,0
+fact_actions_weekly.csv,346,R06 2023-09-03 vector_control,coverage_pct,68270,57.116970043840155,57.116970043840155,0
+fact_actions_weekly.csv,347,R06 2023-09-10 vector_control,coverage_pct,68275,30.080926130945983,30.080926130945983,0
+fact_actions_weekly.csv,352,R06 2023-10-15 travel_limit,coverage_pct,68291,34.65010756944473,34.65010756944473,0
+fact_actions_weekly.csv,360,R06 2024-02-04 school_close,coverage_pct,68330,67.06362558483767,67.06362558483767,0
+fact_actions_weekly.csv,361,R06 2024-02-11 school_close,coverage_pct,68333,90.37277160677942,90.37277160677942,0
+fact_actions_weekly.csv,362,R06 2024-02-11 travel_limit,coverage_pct,68335,19.539216263767255,19.539216263767255,0
+fact_actions_weekly.csv,363,R06 2024-05-12 mask,coverage_pct,68362,46.34686757498861,46.34686757498861,0
+fact_actions_weekly.csv,364,R06 2024-06-02 vector_control,coverage_pct,68371,38.420064221844044,38.420064221844044,0
+fact_actions_weekly.csv,365,R06 2024-06-09 vector_control,coverage_pct,68376,55.7198550353789,55.7198550353789,0
+fact_actions_weekly.csv,366,R06 2024-06-30 vector_control,coverage_pct,68387,37.680644716583174,37.680644716583174,0
+fact_actions_weekly.csv,367,R06 2024-07-21 mask,coverage_pct,68397,41.93850798650563,41.93850798650563,0
+fact_actions_weekly.csv,368,R06 2024-07-21 vector_control,coverage_pct,68400,49.24085404431846,49.24085404431846,0
+fact_actions_weekly.csv,369,R06 2024-07-28 school_close,coverage_pct,68403,81.36589830093962,81.36589830093962,0
+fact_actions_weekly.csv,370,R06 2024-07-28 vector_control,coverage_pct,68406,44.956977681711464,44.956977681711464,0
+fact_actions_weekly.csv,371,R06 2024-08-04 school_close,coverage_pct,68409,64.8362929460385,64.8362929460385,0
+fact_actions_weekly.csv,372,R06 2024-08-04 vector_control,coverage_pct,68412,53.0194219429605,53.0194219429605,0
+fact_actions_weekly.csv,373,R06 2024-08-04 travel_limit,coverage_pct,68414,41.498023685771045,41.498023685771045,0
+fact_actions_weekly.csv,374,R06 2024-08-11 school_close,coverage_pct,68416,84.66340921946194,84.66340921946194,0
+fact_actions_weekly.csv,375,R06 2024-08-18 vector_control,coverage_pct,68422,67.10329783272836,67.10329783272836,0
+fact_actions_weekly.csv,376,R06 2024-09-08 vector_control,coverage_pct,68433,52.30044795354462,52.30044795354462,0
+fact_actions_weekly.csv,379,R06 2024-10-06 mask,coverage_pct,68445,30.87318945416503,30.87318945416503,0
+fact_actions_weekly.csv,382,R06 2024-10-20 mask,coverage_pct,68453,22.784835633465804,22.784835633465804,0
+fact_actions_weekly.csv,388,R06 2024-11-24 mask,coverage_pct,68470,26.114767049515198,26.114767049515198,0
+fact_actions_weekly.csv,390,R06 2024-12-01 mask,coverage_pct,68475,53.13013651919357,53.13013651919357,0
+fact_actions_weekly.csv,392,R06 2024-12-15 mask,coverage_pct,68482,73.34953235985387,73.34953235985387,0
+fact_actions_weekly.csv,393,R07 2023-01-22 travel_limit,coverage_pct,68496,28.271247623640118,28.271247623640118,0
+fact_actions_weekly.csv,394,R07 2023-02-05 school_close,coverage_pct,68500,91.70732082030229,91.70732082030229,0
+fact_actions_weekly.csv,395,R07 2023-02-12 school_close,coverage_pct,68503,90.06517362767681,90.06517362767681,0
+fact_actions_weekly.csv,396,R07 2023-03-26 mask,coverage_pct,68517,77.39431039757912,77.39431039757912,0
+fact_actions_weekly.csv,397,R07 2023-04-23 mask,coverage_pct,68527,24.05859736984236,24.05859736984236,0
+fact_actions_weekly.csv,398,R07 2023-05-28 mask,coverage_pct,68539,25.898089142998373,25.898089142998373,0
+fact_actions_weekly.csv,399,R07 2023-06-04 vector_control,coverage_pct,68544,56.23245516831227,56.23245516831227,0
+fact_actions_weekly.csv,400,R07 2023-06-11 mask,coverage_pct,68548,75.03111027334742,75.03111027334742,0
+fact_actions_weekly.csv,401,R07 2023-06-11 vector_control,coverage_pct,68551,26.152881585161897,26.152881585161897,0
+fact_actions_weekly.csv,402,R07 2023-06-18 travel_limit,coverage_pct,68556,29.35619863976598,29.35619863976598,0
+fact_actions_weekly.csv,403,R07 2023-07-09 vector_control,coverage_pct,68566,36.645581661924375,36.645581661924375,0
+fact_actions_weekly.csv,404,R07 2023-07-16 vector_control,coverage_pct,68571,51.42458511942276,51.42458511942276,0
+fact_actions_weekly.csv,405,R07 2023-07-23 vector_control,coverage_pct,68576,21.496680412723727,21.496680412723727,0
+fact_actions_weekly.csv,406,R07 2023-07-30 mask,coverage_pct,68580,36.41991418851363,36.41991418851363,0
+fact_actions_weekly.csv,407,R07 2023-07-30 school_close,coverage_pct,68581,66.97037275388548,66.97037275388548,0
+fact_actions_weekly.csv,408,R07 2023-07-30 vector_control,coverage_pct,68584,50.962304462689445,50.962304462689445,0
+fact_actions_weekly.csv,409,R07 2023-08-06 school_close,coverage_pct,68587,90.10751720042893,90.10751720042893,0
+fact_actions_weekly.csv,410,R07 2023-08-06 vector_control,coverage_pct,68590,48.46486109898943,48.46486109898943,0
+fact_actions_weekly.csv,411,R07 2023-08-13 mask,coverage_pct,68594,52.699441380556145,52.699441380556145,0
+fact_actions_weekly.csv,412,R07 2023-08-13 school_close,coverage_pct,68595,79.99637110990858,79.99637110990858,0
+fact_actions_weekly.csv,413,R07 2023-08-13 vector_control,coverage_pct,68598,55.667389112518535,55.667389112518535,0
+fact_actions_weekly.csv,414,R07 2023-08-20 mask,coverage_pct,68602,58.251634989656914,58.251634989656914,0
+fact_actions_weekly.csv,415,R07 2023-08-20 vector_control,coverage_pct,68605,30.74021735990835,30.74021735990835,0
+fact_actions_weekly.csv,416,R07 2023-08-27 vector_control,coverage_pct,68610,52.97738102126211,52.97738102126211,0
+fact_actions_weekly.csv,428,R07 2024-02-04 mask,coverage_pct,68671,74.68593617652141,74.68593617652141,0
+fact_actions_weekly.csv,429,R07 2024-02-04 school_close,coverage_pct,68672,93.47092030342235,93.47092030342235,0
+fact_actions_weekly.csv,430,R07 2024-02-04 travel_limit,coverage_pct,68674,44.49927711412337,44.49927711412337,0
+fact_actions_weekly.csv,431,R07 2024-02-11 school_close,coverage_pct,68676,78.40088150475853,78.40088150475853,0
+fact_actions_weekly.csv,432,R07 2024-02-18 travel_limit,coverage_pct,68680,43.61943344986871,43.61943344986871,0
+fact_actions_weekly.csv,433,R07 2024-04-21 mask,coverage_pct,68699,38.52565486455286,38.52565486455286,0
+fact_actions_weekly.csv,434,R07 2024-04-28 mask,coverage_pct,68703,73.94063372039318,73.94063372039318,0
+fact_actions_weekly.csv,435,R07 2024-06-16 mask,coverage_pct,68721,67.90104585686865,67.90104585686865,0
+fact_actions_weekly.csv,436,R07 2024-06-30 vector_control,coverage_pct,68730,43.06618542487861,43.06618542487861,0
+fact_actions_weekly.csv,437,R07 2024-07-14 travel_limit,coverage_pct,68738,22.840247923322575,22.840247923322575,0
+fact_actions_weekly.csv,438,R07 2024-07-21 vector_control,coverage_pct,68742,46.63077986036307,46.63077986036307,0
+fact_actions_weekly.csv,439,R07 2024-07-28 school_close,coverage_pct,68745,86.82661543993291,86.82661543993291,0
+fact_actions_weekly.csv,440,R07 2024-07-28 vector_control,coverage_pct,68748,24.137907246549908,24.137907246549908,0
+fact_actions_weekly.csv,441,R07 2024-08-04 school_close,coverage_pct,68751,80.48353439711678,80.48353439711678,0
+fact_actions_weekly.csv,442,R07 2024-08-11 school_close,coverage_pct,68755,63.06179834827138,63.06179834827138,0
+fact_actions_weekly.csv,443,R07 2024-08-18 vector_control,coverage_pct,68761,58.596001330250076,58.596001330250076,0
+fact_actions_weekly.csv,444,R07 2024-09-01 vector_control,coverage_pct,68769,35.08981539168957,35.08981539168957,0
+fact_actions_weekly.csv,445,R07 2024-09-08 vector_control,coverage_pct,68774,30.805495113186392,30.805495113186392,0
+fact_actions_weekly.csv,447,R07 2024-09-22 travel_limit,coverage_pct,68781,26.550135014638087,26.550135014638087,0
+fact_actions_weekly.csv,449,R07 2024-10-06 mask,coverage_pct,68787,37.98890123043251,37.98890123043251,0
+fact_actions_weekly.csv,454,R07 2024-10-27 travel_limit,coverage_pct,68799,45.450392689868146,45.450392689868146,0
+fact_actions_weekly.csv,459,R07 2024-12-01 mask,coverage_pct,68814,62.59770273585792,62.59770273585792,0
+fact_actions_weekly.csv,461,R07 2024-12-08 mask,coverage_pct,68819,69.93833335406822,69.93833335406822,0
+fact_actions_weekly.csv,462,R07 2024-12-15 mask,coverage_pct,68823,41.36548874799319,41.36548874799319,0
+fact_actions_weekly.csv,463,R07 2024-12-22 mask,coverage_pct,68827,36.270547610924645,36.270547610924645,0
+fact_actions_weekly.csv,464,R08 2023-01-22 mask,coverage_pct,68839,63.176503397791365,63.176503397791365,0
+fact_actions_weekly.csv,465,R08 2023-02-05 school_close,coverage_pct,68844,63.35858671985883,63.35858671985883,0
+fact_actions_weekly.csv,466,R08 2023-02-12 school_close,coverage_pct,68847,63.5026454025758,63.5026454025758,0
+fact_actions_weekly.csv,467,R08 2023-05-21 mask,coverage_pct,68877,76.57238604870895,76.57238604870895,0
+fact_actions_weekly.csv,468,R08 2023-05-28 mask,coverage_pct,68881,36.93817321990826,36.93817321990826,0
+fact_actions_weekly.csv,469,R08 2023-06-11 vector_control,coverage_pct,68889,66.29933852585708,66.29933852585708,0
+fact_actions_weekly.csv,470,R08 2023-07-02 vector_control,coverage_pct,68900,65.99259098544049,65.99259098544049,0
+fact_actions_weekly.csv,471,R08 2023-07-09 vector_control,coverage_pct,68905,23.159594806615722,23.159594806615722,0
+fact_actions_weekly.csv,472,R08 2023-07-09 travel_limit,coverage_pct,68907,35.36250330544578,35.36250330544578,0
+fact_actions_weekly.csv,473,R08 2023-07-16 vector_control,coverage_pct,68911,54.217007505158854,54.217007505158854,0
+fact_actions_weekly.csv,474,R08 2023-07-23 mask,coverage_pct,68915,59.57198475641709,59.57198475641709,0
+fact_actions_weekly.csv,475,R08 2023-07-30 school_close,coverage_pct,68919,92.82653003652293,92.82653003652293,0
+fact_actions_weekly.csv,476,R08 2023-08-06 school_close,coverage_pct,68923,65.00844454633624,65.00844454633624,0
+fact_actions_weekly.csv,477,R08 2023-08-13 mask,coverage_pct,68928,53.59236045817547,53.59236045817547,0
+fact_actions_weekly.csv,478,R08 2023-08-13 school_close,coverage_pct,68929,70.26665406422276,70.26665406422276,0
+fact_actions_weekly.csv,479,R08 2023-08-20 vector_control,coverage_pct,68935,56.54475838273568,56.54475838273568,0
+fact_actions_weekly.csv,480,R08 2023-09-24 mask,coverage_pct,68950,21.580341049611818,21.580341049611818,0
+fact_actions_weekly.csv,487,R08 2023-11-05 mask,coverage_pct,68970,26.65708612348815,26.65708612348815,0
+fact_actions_weekly.csv,489,R08 2023-11-12 mask,coverage_pct,68975,44.35711649217566,44.35711649217566,0
+fact_actions_weekly.csv,493,R08 2023-12-03 mask,coverage_pct,68986,37.54769276383265,37.54769276383265,0
+fact_actions_weekly.csv,495,R08 2024-01-14 travel_limit,coverage_pct,69001,26.19478927938993,26.19478927938993,0
+fact_actions_weekly.csv,496,R08 2024-01-28 mask,coverage_pct,69006,50.299983600133544,50.299983600133544,0
+fact_actions_weekly.csv,497,R08 2024-02-04 school_close,coverage_pct,69009,68.39915652101234,68.39915652101234,0
+fact_actions_weekly.csv,498,R08 2024-02-11 school_close,coverage_pct,69012,61.48933969709855,61.48933969709855,0
+fact_actions_weekly.csv,499,R08 2024-02-25 travel_limit,coverage_pct,69018,35.209782807272575,35.209782807272575,0
+fact_actions_weekly.csv,500,R08 2024-03-24 mask,coverage_pct,69027,48.22884992367948,48.22884992367948,0
+fact_actions_weekly.csv,501,R08 2024-04-28 mask,coverage_pct,69039,76.98113166924267,76.98113166924267,0
+fact_actions_weekly.csv,502,R08 2024-06-23 vector_control,coverage_pct,69061,45.62983991645852,45.62983991645852,0
+fact_actions_weekly.csv,503,R08 2024-07-07 vector_control,coverage_pct,69069,57.8419014104812,57.8419014104812,0
+fact_actions_weekly.csv,504,R08 2024-07-14 vector_control,coverage_pct,69074,21.84152522166694,21.84152522166694,0
+fact_actions_weekly.csv,505,R08 2024-07-28 school_close,coverage_pct,69080,72.43591151126587,72.43591151126587,0
+fact_actions_weekly.csv,506,R08 2024-08-04 school_close,coverage_pct,69084,93.62052016207349,93.62052016207349,0
+fact_actions_weekly.csv,507,R08 2024-08-11 school_close,coverage_pct,69088,89.0924382282011,89.0924382282011,0
+fact_actions_weekly.csv,508,R08 2024-08-11 vector_control,coverage_pct,69091,26.166707536188433,26.166707536188433,0
+fact_actions_weekly.csv,509,R08 2024-09-08 mask,coverage_pct,69104,69.3790118963772,69.3790118963772,0
+fact_actions_weekly.csv,512,R08 2024-10-06 mask,coverage_pct,69117,61.124340773716916,61.124340773716916,0
+fact_actions_weekly.csv,516,R08 2024-10-20 travel_limit,coverage_pct,69126,40.29182232557213,40.29182232557213,0
+fact_actions_weekly.csv,518,R08 2024-11-03 mask,coverage_pct,69132,29.44235633186799,29.44235633186799,0
+fact_actions_weekly.csv,524,R09 2023-01-01 travel_limit,coverage_pct,69157,29.175996851812155,29.175996851812155,0
+fact_actions_weekly.csv,525,R09 2023-01-15 mask,coverage_pct,69162,46.777673494712545,46.777673494712545,0
+fact_actions_weekly.csv,526,R09 2023-01-15 travel_limit,coverage_pct,69164,30.77672386366089,30.77672386366089,0
+fact_actions_weekly.csv,527,R09 2023-01-22 mask,coverage_pct,69167,36.22477461432538,36.22477461432538,0
+fact_actions_weekly.csv,528,R09 2023-01-29 mask,coverage_pct,69171,29.11521932635742,29.11521932635742,0
+fact_actions_weekly.csv,529,R09 2023-02-05 school_close,coverage_pct,69174,94.83014078993244,94.83014078993244,0
+fact_actions_weekly.csv,530,R09 2023-02-05 travel_limit,coverage_pct,69176,31.65425836562669,31.65425836562669,0
+fact_actions_weekly.csv,531,R09 2023-02-12 school_close,coverage_pct,69178,87.02587634934434,87.02587634934434,0
+fact_actions_weekly.csv,532,R09 2023-03-12 mask,coverage_pct,69188,36.81460357978708,36.81460357978708,0
+fact_actions_weekly.csv,533,R09 2023-03-19 travel_limit,coverage_pct,69192,14.805269737195577,14.805269737195577,0
+fact_actions_weekly.csv,534,R09 2023-04-16 travel_limit,coverage_pct,69201,49.515744163264486,49.515744163264486,0
+fact_actions_weekly.csv,535,R09 2023-05-07 travel_limit,coverage_pct,69208,43.99566864381199,43.99566864381199,0
+fact_actions_weekly.csv,536,R09 2023-06-11 vector_control,coverage_pct,69221,57.90148060143125,57.90148060143125,0
+fact_actions_weekly.csv,537,R09 2023-06-25 mask,coverage_pct,69228,73.46560923155619,73.46560923155619,0
+fact_actions_weekly.csv,538,R09 2023-06-25 vector_control,coverage_pct,69231,46.48761434804696,46.48761434804696,0
+fact_actions_weekly.csv,539,R09 2023-07-02 vector_control,coverage_pct,69236,51.39201045506421,51.39201045506421,0
+fact_actions_weekly.csv,540,R09 2023-07-09 vector_control,coverage_pct,69241,46.56551211946868,46.56551211946868,0
+fact_actions_weekly.csv,541,R09 2023-07-30 school_close,coverage_pct,69250,75.14339976504223,75.14339976504223,0
+fact_actions_weekly.csv,542,R09 2023-07-30 vector_control,coverage_pct,69253,20.273643785539413,20.273643785539413,0
+fact_actions_weekly.csv,543,R09 2023-08-06 mask,coverage_pct,69257,21.854389495480344,21.854389495480344,0
+fact_actions_weekly.csv,544,R09 2023-08-06 school_close,coverage_pct,69258,92.90234779641736,92.90234779641736,0
+fact_actions_weekly.csv,545,R09 2023-08-06 vector_control,coverage_pct,69261,62.67992372825469,62.67992372825469,0
+fact_actions_weekly.csv,546,R09 2023-08-13 school_close,coverage_pct,69264,90.22073544843127,90.22073544843127,0
+fact_actions_weekly.csv,547,R09 2023-08-20 vector_control,coverage_pct,69270,22.283057275891537,22.283057275891537,0
+fact_actions_weekly.csv,548,R09 2023-09-03 vector_control,coverage_pct,69278,20.87905563970954,20.87905563970954,0
+fact_actions_weekly.csv,550,R09 2023-10-01 mask,coverage_pct,69290,45.13650415336667,45.13650415336667,0
+fact_actions_weekly.csv,561,R09 2024-01-07 mask,coverage_pct,69330,59.438711558122456,59.438711558122456,0
+fact_actions_weekly.csv,562,R09 2024-01-21 mask,coverage_pct,69336,30.143841049805843,30.143841049805843,0
+fact_actions_weekly.csv,563,R09 2024-02-04 school_close,coverage_pct,69341,86.54749633581864,86.54749633581864,0
+fact_actions_weekly.csv,564,R09 2024-02-11 school_close,coverage_pct,69344,73.38545046312339,73.38545046312339,0
+fact_actions_weekly.csv,565,R09 2024-03-10 travel_limit,coverage_pct,69354,19.582144907867203,19.582144907867203,0
+fact_actions_weekly.csv,566,R09 2024-04-14 mask,coverage_pct,69365,22.306477331467377,22.306477331467377,0
+fact_actions_weekly.csv,567,R09 2024-05-12 mask,coverage_pct,69375,51.595121399041,51.595121399041,0
+fact_actions_weekly.csv,568,R09 2024-06-16 mask,coverage_pct,69389,70.76049319328683,70.76049319328683,0
+fact_actions_weekly.csv,569,R09 2024-06-16 vector_control,coverage_pct,69392,27.549440303734283,27.549440303734283,0
+fact_actions_weekly.csv,570,R09 2024-07-07 mask,coverage_pct,69402,54.069733822490456,54.069733822490456,0
+fact_actions_weekly.csv,571,R09 2024-07-14 vector_control,coverage_pct,69408,54.22517395195735,54.22517395195735,0
+fact_actions_weekly.csv,572,R09 2024-07-28 school_close,coverage_pct,69414,72.66326243909747,72.66326243909747,0
+fact_actions_weekly.csv,573,R09 2024-07-28 vector_control,coverage_pct,69417,61.799380081400045,61.799380081400045,0
+fact_actions_weekly.csv,574,R09 2024-08-04 school_close,coverage_pct,69420,85.70530927578808,85.70530927578808,0
+fact_actions_weekly.csv,575,R09 2024-08-04 vector_control,coverage_pct,69423,58.46691556421398,58.46691556421398,0
+fact_actions_weekly.csv,576,R09 2024-08-11 school_close,coverage_pct,69426,63.56000564226817,63.56000564226817,0
+fact_actions_weekly.csv,577,R09 2024-08-11 vector_control,coverage_pct,69429,33.37423895557496,33.37423895557496,0
+fact_actions_weekly.csv,578,R09 2024-09-08 vector_control,coverage_pct,69443,31.660982823027467,31.660982823027467,0
+fact_actions_weekly.csv,579,R09 2024-09-22 mask,coverage_pct,69449,27.936487039474688,27.936487039474688,0
+fact_actions_weekly.csv,581,R09 2024-09-29 mask,coverage_pct,69454,49.81275909875019,49.81275909875019,0
+fact_actions_weekly.csv,583,R09 2024-10-06 mask,coverage_pct,69459,71.726447716845,71.726447716845,0
+fact_actions_weekly.csv,593,R09 2024-12-15 mask,coverage_pct,69490,53.52537084789363,53.52537084789363,0
+fact_actions_weekly.csv,594,R09 2024-12-22 mask,coverage_pct,69494,26.56492070089979,26.56492070089979,0
+fact_actions_weekly.csv,595,R10 2023-02-05 school_close,coverage_pct,69509,83.4691208973555,83.4691208973555,0
+fact_actions_weekly.csv,596,R10 2023-02-12 school_close,coverage_pct,69512,83.63489515216192,83.63489515216192,0
+fact_actions_weekly.csv,597,R10 2023-06-04 mask,coverage_pct,69546,33.00309082242654,33.00309082242654,0
+fact_actions_weekly.csv,598,R10 2023-06-18 vector_control,coverage_pct,69555,27.367219493840533,27.367219493840533,0
+fact_actions_weekly.csv,599,R10 2023-06-25 mask,coverage_pct,69559,30.220735003931892,30.220735003931892,0
+fact_actions_weekly.csv,600,R10 2023-06-25 vector_control,coverage_pct,69562,52.72578140885255,52.72578140885255,0
+fact_actions_weekly.csv,601,R10 2023-07-02 vector_control,coverage_pct,69567,29.817442107063812,29.817442107063812,0
+fact_actions_weekly.csv,602,R10 2023-07-09 vector_control,coverage_pct,69572,67.81735984465857,67.81735984465857,0
+fact_actions_weekly.csv,603,R10 2023-07-23 mask,coverage_pct,69579,75.94379230929253,75.94379230929253,0
+fact_actions_weekly.csv,604,R10 2023-07-30 school_close,coverage_pct,69583,83.78188957871522,83.78188957871522,0
+fact_actions_weekly.csv,605,R10 2023-08-06 school_close,coverage_pct,69587,81.43432273070144,81.43432273070144,0
+fact_actions_weekly.csv,606,R10 2023-08-06 vector_control,coverage_pct,69590,69.81231280549993,69.81231280549993,0
+fact_actions_weekly.csv,607,R10 2023-08-13 school_close,coverage_pct,69593,67.10888509195969,67.10888509195969,0
+fact_actions_weekly.csv,608,R10 2023-08-13 vector_control,coverage_pct,69596,66.10938669608294,66.10938669608294,0
+fact_actions_weekly.csv,609,R10 2023-08-20 mask,coverage_pct,69600,27.208066365105644,27.208066365105644,0
+fact_actions_weekly.csv,610,R10 2023-08-27 mask,coverage_pct,69605,54.34479648520332,54.34479648520332,0
+fact_actions_weekly.csv,611,R10 2023-09-03 travel_limit,coverage_pct,69611,23.58950235928097,23.58950235928097,0
+fact_actions_weekly.csv,614,R10 2023-10-08 mask,coverage_pct,69625,26.867671757253568,26.867671757253568,0
+fact_actions_weekly.csv,622,R10 2023-11-19 travel_limit,coverage_pct,69646,21.006192271622087,21.006192271622087,0
+fact_actions_weekly.csv,625,R10 2023-12-24 mask,coverage_pct,69659,70.4772969764932,70.4772969764932,0
+fact_actions_weekly.csv,626,R10 2023-12-24 travel_limit,coverage_pct,69661,18.096185343654415,18.096185343654415,0
+fact_actions_weekly.csv,627,R10 2024-01-07 mask,coverage_pct,69666,29.072033769207703,29.072033769207703,0
+fact_actions_weekly.csv,628,R10 2024-02-04 school_close,coverage_pct,69675,74.35445561476241,74.35445561476241,0
+fact_actions_weekly.csv,629,R10 2024-02-11 school_close,coverage_pct,69678,80.41465129607298,80.41465129607298,0
+fact_actions_weekly.csv,630,R10 2024-04-07 mask,coverage_pct,69696,65.15160370805697,65.15160370805697,0
+fact_actions_weekly.csv,631,R10 2024-04-21 mask,coverage_pct,69702,78.78109165674746,78.78109165674746,0
+fact_actions_weekly.csv,632,R10 2024-04-28 mask,coverage_pct,69706,56.924689724993804,56.924689724993804,0
+fact_actions_weekly.csv,633,R10 2024-06-30 vector_control,coverage_pct,69731,49.11397520111258,49.11397520111258,0
+fact_actions_weekly.csv,634,R10 2024-07-07 vector_control,coverage_pct,69736,57.72688761275943,57.72688761275943,0
+fact_actions_weekly.csv,635,R10 2024-07-14 vector_control,coverage_pct,69741,21.578539657119894,21.578539657119894,0
+fact_actions_weekly.csv,636,R10 2024-07-28 school_close,coverage_pct,69747,72.5262371616604,72.5262371616604,0
+fact_actions_weekly.csv,637,R10 2024-07-28 vector_control,coverage_pct,69750,53.90873055829796,53.90873055829796,0
+fact_actions_weekly.csv,638,R10 2024-08-04 school_close,coverage_pct,69753,82.53654321333286,82.53654321333286,0
+fact_actions_weekly.csv,639,R10 2024-08-04 vector_control,coverage_pct,69756,47.079942533357794,47.079942533357794,0
+fact_actions_weekly.csv,640,R10 2024-08-11 school_close,coverage_pct,69759,90.80809018512532,90.80809018512532,0
+fact_actions_weekly.csv,641,R10 2024-08-11 vector_control,coverage_pct,69762,43.115666564301904,43.115666564301904,0
+fact_actions_weekly.csv,642,R10 2024-08-25 vector_control,coverage_pct,69770,65.68218644126,65.68218644126,0
+fact_actions_weekly.csv,645,R10 2024-09-29 travel_limit,coverage_pct,69786,31.559819990198523,31.559819990198523,0
+fact_actions_weekly.csv,648,R10 2024-10-20 mask,coverage_pct,69795,73.78550777067059,73.78550777067059,0
+fact_actions_weekly.csv,650,R10 2024-10-27 mask,coverage_pct,69800,75.0333398430293,75.0333398430293,0
+fact_actions_weekly.csv,654,R10 2024-11-17 mask,coverage_pct,69811,73.04619487638399,73.04619487638399,0
